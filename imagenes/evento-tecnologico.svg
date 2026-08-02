@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+  <rect width="900" height="420" fill="white"/>
+  <rect x="170" y="70" width="560" height="270" rx="12" fill="none" stroke="black" stroke-width="8"/>
+  <rect x="205" y="105" width="490" height="195" fill="#e8f0fe" stroke="black" stroke-width="4"/>
+  <line x1="370" y1="340" x2="530" y2="340" stroke="black" stroke-width="10"/>
+  <line x1="450" y1="340" x2="450" y2="385" stroke="black" stroke-width="10"/>
+  <line x1="350" y1="385" x2="550" y2="385" stroke="black" stroke-width="10"/>
+  <text x="450" y="180" text-anchor="middle" font-family="Arial" font-size="46">INNOVATECH</text>
+  <text x="450" y="245" text-anchor="middle" font-family="Arial" font-size="60" font-weight="bold">2026</text>
+</svg>

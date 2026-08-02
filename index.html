@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sitio oficial de registro para el evento tecnológico Innovatech 2026.">
+    <title>Innovatech 2026</title>
+</head>
+<body>
+
+    <header>
+        <h1>Innovatech 2026</h1>
+        <p>Encuentro de innovación, desarrollo web y nuevas tecnologías.</p>
+
+        <nav>
+            <a href="#inicio">Inicio</a> |
+            <a href="#agenda">Agenda</a> |
+            <a href="#conferencistas">Conferencistas</a> |
+            <a href="#multimedia">Multimedia</a> |
+            <a href="#registro">Registro</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <section id="inicio">
+            <h2>Acerca del evento</h2>
+
+            <article>
+                <h3>Una experiencia para aprender y conectar</h3>
+                <p>
+                    Innovatech 2026 es un evento dirigido a estudiantes, desarrolladores y
+                    personas interesadas en conocer las tendencias actuales de tecnología,
+                    programación, seguridad informática e infraestructura web.
+                </p>
+
+                <p>
+                    Fecha: 15 de agosto de 2026<br>
+                    Horario: 8:00 a 17:00 horas<br>
+                    Lugar: Centro de Convenciones Tecnológicas, Guatemala
+                </p>
+
+                <img src="imagenes/evento-tecnologico.svg"
+                     alt="Ilustración de una computadora y elementos tecnológicos del evento Innovatech 2026"
+                     width="600">
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="agenda">
+            <h2>Agenda del evento</h2>
+
+            <table border="1">
+                <caption>Programa general de Innovatech 2026</caption>
+                <thead>
+                    <tr>
+                        <th>Hora</th>
+                        <th>Actividad</th>
+                        <th>Conferencista</th>
+                        <th>Salón</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>08:00</td>
+                        <td>Registro de participantes</td>
+                        <td>Equipo organizador</td>
+                        <td>Recepción</td>
+                    </tr>
+                    <tr>
+                        <td>09:00</td>
+                        <td>El futuro del desarrollo web</td>
+                        <td>Laura Méndez</td>
+                        <td>Salón Principal</td>
+                    </tr>
+                    <tr>
+                        <td>10:30</td>
+                        <td>Seguridad informática para principiantes</td>
+                        <td>Carlos Ramírez</td>
+                        <td>Salón 2</td>
+                    </tr>
+                    <tr>
+                        <td>13:00</td>
+                        <td>Infraestructura web con Linux y Apache</td>
+                        <td>Ana López</td>
+                        <td>Laboratorio</td>
+                    </tr>
+                    <tr>
+                        <td>15:00</td>
+                        <td>Taller práctico de HTML5</td>
+                        <td>José Morales</td>
+                        <td>Laboratorio</td>
+                    </tr>
+                    <tr>
+                        <td>16:30</td>
+                        <td>Cierre y entrega de reconocimientos</td>
+                        <td>Equipo organizador</td>
+                        <td>Salón Principal</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="conferencistas">
+            <h2>Conferencistas y actividades</h2>
+
+            <article>
+                <h3>Conferencistas invitados</h3>
+                <ul>
+                    <li>Laura Méndez: especialista en desarrollo web.</li>
+                    <li>Carlos Ramírez: consultor en seguridad informática.</li>
+                    <li>Ana López: administradora de servidores Linux.</li>
+                    <li>José Morales: instructor de tecnologías HTML5.</li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>Actividades disponibles</h3>
+                <ol>
+                    <li>Conferencias técnicas.</li>
+                    <li>Taller práctico de HTML5.</li>
+                    <li>Demostración de servidores web.</li>
+                    <li>Espacio de preguntas y respuestas.</li>
+                    <li>Entrega de reconocimientos.</li>
+                </ol>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="multimedia">
+            <h2>Contenido multimedia</h2>
+
+            <article>
+                <h3>Audio de presentación</h3>
+                <audio controls>
+                    <source src="audio/presentacion.mp3" type="audio/mpeg">
+                    Su navegador no admite el elemento de audio.
+                </audio>
+            </article>
+
+            <article>
+                <h3>Video promocional</h3>
+                <video controls width="640" poster="imagenes/evento-tecnologico.svg">
+                    <source src="video/promocional.mp4" type="video/mp4">
+                    Su navegador no admite el elemento de video.
+                </video>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="registro">
+            <h2>Formulario de inscripción</h2>
+
+            <form action="#" method="post" enctype="multipart/form-data" autocomplete="on">
+                <input type="hidden" name="codigo_evento" value="INNOVATECH-2026">
+
+                <fieldset>
+                    <legend>Datos personales</legend>
+
+                    <p>
+                        <label for="nombre">Nombre completo:</label><br>
+                        <input type="text" id="nombre" name="nombre"
+                               placeholder="Escriba su nombre completo"
+                               minlength="5" maxlength="80"
+                               autocomplete="name" autofocus required>
+                    </p>
+
+                    <p>
+                        <label for="usuario">Usuario:</label><br>
+                        <input type="text" id="usuario" name="usuario"
+                               placeholder="Ejemplo: mario2026"
+                               minlength="4" maxlength="20"
+                               pattern="[A-Za-z0-9]+"
+                               autocomplete="username" required>
+                    </p>
+
+                    <p>
+                        <label for="contrasena">Contraseña:</label><br>
+                        <input type="password" id="contrasena" name="contrasena"
+                               placeholder="Mínimo 8 caracteres"
+                               minlength="8" maxlength="20"
+                               autocomplete="new-password" required>
+                    </p>
+
+                    <p>
+                        <label for="correo">Correo electrónico:</label><br>
+                        <input type="email" id="correo" name="correo"
+                               placeholder="nombre@correo.com"
+                               autocomplete="email" required>
+                    </p>
+
+                    <p>
+                        <label for="telefono">Teléfono:</label><br>
+                        <input type="tel" id="telefono" name="telefono"
+                               placeholder="5555-5555"
+                               pattern="[0-9]{4}-[0-9]{4}"
+                               autocomplete="tel" required>
+                    </p>
+
+                    <p>
+                        <label for="sitio">Sitio web o perfil profesional:</label><br>
+                        <input type="url" id="sitio" name="sitio"
+                               placeholder="https://ejemplo.com">
+                    </p>
+
+                    <p>
+                        <label for="edad">Edad:</label><br>
+                        <input type="number" id="edad" name="edad"
+                               min="15" max="80" step="1" required>
+                    </p>
+
+                    <p>
+                        <label for="identificador">Código asignado:</label><br>
+                        <input type="text" id="identificador" name="identificador"
+                               value="PARTICIPANTE-2026" readonly>
+                    </p>
+
+                    <p>
+                        <label for="pais">País del evento:</label><br>
+                        <input type="text" id="pais" name="pais"
+                               value="Guatemala" disabled>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Fecha y disponibilidad</legend>
+
+                    <p>
+                        <label for="nacimiento">Fecha de nacimiento:</label><br>
+                        <input type="date" id="nacimiento" name="nacimiento"
+                               min="1946-01-01" max="2011-12-31" required>
+                    </p>
+
+                    <p>
+                        <label for="hora_llegada">Hora estimada de llegada:</label><br>
+                        <input type="time" id="hora_llegada" name="hora_llegada"
+                               min="07:00" max="10:00" step="900" required>
+                    </p>
+
+                    <p>
+                        <label for="cita">Fecha y hora de orientación:</label><br>
+                        <input type="datetime-local" id="cita" name="cita"
+                               min="2026-08-01T08:00"
+                               max="2026-08-14T17:00">
+                    </p>
+
+                    <p>
+                        <label for="mes">Mes en que desea recibir información:</label><br>
+                        <input type="month" id="mes" name="mes"
+                               min="2026-07" max="2026-12">
+                    </p>
+
+                    <p>
+                        <label for="semana">Semana preferida para actividades:</label><br>
+                        <input type="week" id="semana" name="semana"
+                               min="2026-W31" max="2026-W40">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Preferencias del participante</legend>
+
+                    <p>
+                        <label for="buscar">Buscar tema de interés:</label><br>
+                        <input type="search" id="buscar" name="buscar"
+                               placeholder="HTML5, Linux, seguridad...">
+                    </p>
+
+                    <p>
+                        <label for="color">Color preferido para su identificación:</label><br>
+                        <input type="color" id="color" name="color" value="#0000ff">
+                    </p>
+
+                    <p>
+                        <label for="experiencia">Nivel de experiencia (0 a 10):</label><br>
+                        <input type="range" id="experiencia" name="experiencia"
+                               min="0" max="10" step="1" value="5">
+                    </p>
+
+                    <p>Modalidad preferida:</p>
+                    <input type="radio" id="presencial" name="modalidad"
+                           value="presencial" checked required>
+                    <label for="presencial">Presencial</label><br>
+
+                    <input type="radio" id="virtual" name="modalidad"
+                           value="virtual">
+                    <label for="virtual">Virtual</label>
+
+                    <p>Temas de interés:</p>
+                    <input type="checkbox" id="html5" name="intereses[]" value="html5" checked>
+                    <label for="html5">HTML5</label><br>
+
+                    <input type="checkbox" id="linux" name="intereses[]" value="linux">
+                    <label for="linux">Linux y Apache</label><br>
+
+                    <input type="checkbox" id="seguridad" name="intereses[]" value="seguridad">
+                    <label for="seguridad">Seguridad informática</label><br>
+
+                    <input type="checkbox" id="programacion" name="intereses[]" value="programacion">
+                    <label for="programacion">Programación</label>
+
+                    <p>
+                        <label for="actividad">Actividad principal:</label><br>
+                        <select id="actividad" name="actividad" required>
+                            <option value="">Seleccione una opción</option>
+                            <option value="desarrollo_web" selected>Desarrollo web</option>
+                            <option value="seguridad">Seguridad informática</option>
+                            <option value="servidores">Servidores Linux</option>
+                            <option value="bases_datos">Bases de datos</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="talleres">Talleres adicionales:</label><br>
+                        <select id="talleres" name="talleres[]" multiple size="4">
+                            <option value="html">HTML5 avanzado</option>
+                            <option value="apache">Configuración de Apache</option>
+                            <option value="git">Control de versiones con Git</option>
+                            <option value="seguridad">Seguridad web básica</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="documentos">Adjuntar identificación o constancia:</label><br>
+                        <input type="file" id="documentos" name="documentos[]"
+                               accept=".pdf,.jpg,.jpeg,.png" multiple required>
+                    </p>
+
+                    <p>
+                        <label for="comentarios">Comentarios o expectativas:</label><br>
+                        <textarea id="comentarios" name="comentarios"
+                                  rows="6" cols="50"
+                                  minlength="10" maxlength="500"
+                                  placeholder="Explique qué espera aprender durante el evento."
+                                  required></textarea>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="terminos" name="terminos"
+                               value="aceptado" required>
+                        <label for="terminos">
+                            Acepto las condiciones de participación.
+                        </label>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Enviar inscripción</button>
+                    <button type="reset">Limpiar formulario</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Proyecto académico de Desarrollo Web</p>
+        <p>Mario Fernando Pérez Pérez - Carnet 2790-21-9197</p>
+        <p>Innovatech 2026</p>
+    </footer>
+
+</body>
+</html>
